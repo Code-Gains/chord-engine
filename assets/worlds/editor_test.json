@@ -1,0 +1,217 @@
+{
+    "editor": {
+        "camera": {
+            "position": [
+                0.0,
+                0.0,
+                10.0
+            ],
+            "rotation": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ]
+        }
+    },
+    "entities": [
+        {
+            "components": [
+                {
+                    "data": {
+                        "position": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "rotation": [
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "scale": [
+                            1.0,
+                            1.0,
+                            1.0
+                        ]
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "data": {
+                        "name": "Cube"
+                    },
+                    "type": "NameComponent"
+                },
+                {
+                    "data": {
+                        "baseColorFactor": [
+                            1.0,
+                            1.0,
+                            1.0,
+                            1.0
+                        ],
+                        "emissiveColor": [
+                            1.0,
+                            1.0,
+                            1.0
+                        ],
+                        "emissiveStrength": 0.0,
+                        "emissiveUseTexture": false,
+                        "meshIndex": 0,
+                        "path": "assets/basicmesh.glb"
+                    },
+                    "type": "MeshComponent"
+                },
+                {
+                    "data": {},
+                    "type": "SingleRenderTag"
+                }
+            ],
+            "id": 2
+        },
+        {
+            "components": [
+                {
+                    "data": {
+                        "position": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "rotation": [
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "scale": [
+                            1.0,
+                            1.0,
+                            1.0
+                        ]
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "data": {
+                        "name": "Sun"
+                    },
+                    "type": "NameComponent"
+                },
+                {
+                    "data": {
+                        "ambient": 0.05000000074505806,
+                        "ambientColor": [
+                            1.0,
+                            1.0,
+                            1.0
+                        ],
+                        "castShadows": true,
+                        "color": [
+                            1.0,
+                            1.0,
+                            1.0
+                        ],
+                        "direction": [
+                            -0.30000001192092896,
+                            1.0,
+                            -0.6000000238418579
+                        ],
+                        "environmentDiffuseIntensity": 0.25,
+                        "environmentSpecularIntensity": 1.0,
+                        "intensity": 3.0,
+                        "manualShadowCascades": false,
+                        "rayShadowBias": 0.009999999776482582,
+                        "rayShadowDistance": 5000.0,
+                        "rayTracedShadows": false,
+                        "shadowCascadeBlend": 0.10000000149011612,
+                        "shadowCascadeCount": 4,
+                        "shadowCascadeEnds": [
+                            20.0,
+                            80.0,
+                            250.0
+                        ],
+                        "shadowDepthBias": 0.10000000149011612,
+                        "shadowDistance": 1200.0,
+                        "shadowNormalBias": 0.5,
+                        "shadowResolution": 2048,
+                        "shadowSplitLambda": 0.8999999761581421
+                    },
+                    "type": "SunlightComponent"
+                }
+            ],
+            "id": 3
+        },
+        {
+            "components": [
+                {
+                    "data": {
+                        "position": [
+                            0.0,
+                            0.0,
+                            7.699999809265137
+                        ],
+                        "rotation": [
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "scale": [
+                            1.0,
+                            1.0,
+                            1.0
+                        ]
+                    },
+                    "type": "Transform"
+                },
+                {
+                    "data": {
+                        "name": "Camera"
+                    },
+                    "type": "NameComponent"
+                },
+                {
+                    "data": {},
+                    "type": "ActiveCameraTag"
+                },
+                {
+                    "data": {
+                        "backgroundMode": "Skybox",
+                        "clearColor": [
+                            0.10000000149011612,
+                            0.10000000149011612,
+                            0.5,
+                            1.0
+                        ],
+                        "exposure": 1.0,
+                        "farPlane": 100000.0,
+                        "fov": 90.0,
+                        "nearPlane": 0.10000000149011612,
+                        "speed": 20.0
+                    },
+                    "type": "Camera"
+                },
+                {
+                    "data": {
+                        "angular": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "linear": [
+                            1.0,
+                            0.0,
+                            0.0
+                        ]
+                    },
+                    "type": "VelocityComponent"
+                }
+            ],
+            "id": 4
+        }
+    ],
+    "version": 1
+}
