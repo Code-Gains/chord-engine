@@ -38,6 +38,15 @@
       "dependsOn": ["configure-release-windows"]
     },
     {
+      "label": "run-editor-release",
+      "type": "process",
+      "command": "${workspaceFolder}/build-release/src/editor/editor.exe",
+      "options": {
+        "cwd": "${workspaceFolder}/build-release/src/editor"
+      },
+      "problemMatcher": []
+    },
+    {
       "label": "build-and-run-editor-release",
       "type": "shell",
       "command": "cmake",
