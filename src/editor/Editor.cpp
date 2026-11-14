@@ -12,6 +12,9 @@
 #include "ViewportGizmoSystem.h"
 #include "NameComponent.h"
 #include "SunlightComponent.h"
+#include "VelocityIntegrationSystem.h"
+#include "JoltPhysicsSystem.h"
+#include <algorithm>
 
 int main() {
     ENGINE_LOG_INFO("Editor starting.");
@@ -24,6 +27,12 @@ int main() {
     std::vector<std::shared_ptr<MeshAsset>> meshes;
     //meshes = core.LoadGltfMeshes(&core, "assets/DamagedHelmet.gltf").value();
     auto& registry = core.GetRegistry();
+
+    // Advance ECS transforms before Jolt syncs its kinematic bodies.
+    const auto physics = std::find_if(core._systems.begin(), core._systems.end(), [](const auto& system) {
+        return dynamic_cast<Engine::JoltPhysicsSystem*>(system.get()) != nullptr;
+    });
+    core._systems.insert(physics, std::make_unique<VelocityIntegrationSystem>(registry, &core));
 
     auto editorCameraEntity = registry.create();
     auto& editorCameraTransform = registry.emplace<Transform>(editorCameraEntity);
